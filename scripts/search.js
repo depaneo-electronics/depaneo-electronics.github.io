@@ -383,7 +383,7 @@
       '<img src="images/noel-sapin.png" alt="" style="position:absolute;right:3%;bottom:7px;width:40%;height:auto;pointer-events:none"/>' +
       '<svg viewBox="0 0 400 18" preserveAspectRatio="none" style="position:absolute;left:-8%;width:116%;bottom:0;height:15px;fill:none;stroke:#699917;stroke-width:2.6;stroke-linecap:round" aria-hidden="true"><path d="M0 12 Q55 5 115 10 T235 9 T400 11"/></svg>' +
       '</div>' +
-      '<p style="font:600 .92rem/1.5 Inter,sans-serif;color:#3f4839;margin:1rem 0 0">L\'entreprise ferme le 24 décembre et rouvre le 4 janvier 2027.</p>' +
+      '<p style="font:600 .92rem/1.5 Inter,sans-serif;color:#3f4839;margin:1rem 0 0">L\'entreprise fermera ses portes le 24 décembre et rouvrira le 4 janvier 2027.</p>' +
       '<p style="font:600 .92rem/1.4 Inter,sans-serif;color:#3f4839;margin:.7rem 0 0">Merci pour votre fidélité&nbsp;!</p>' +
       '<button type="button" id="dep-noel-ok" class="btn-primary" style="font:600 .92rem/1 Inter,sans-serif;padding:.85rem 2rem;border-radius:99px;cursor:pointer;border:0;margin-top:1rem">Continuer vers le site</button>' +
       '</div></div>';
