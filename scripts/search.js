@@ -360,6 +360,45 @@
       ov.firstChild.style.transform = 'none';
     }, 600);
   }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', bienvenue);
-  else bienvenue();
+  /* Bienvenue désactivée pendant les fêtes — pour la réactiver : remettre l'appel à bienvenue() ci-dessous à la place de noel(). */
+  void bienvenue;
+
+  /* ——— Pop-up de Noël (une fois par session, toutes les pages) ——— */
+  function noel() {
+    try { if (sessionStorage.getItem('dep-noel-2026')) return; } catch (e) { return; }
+    var ov = document.createElement('div');
+    ov.id = 'dep-noel';
+    ov.style.cssText = 'position:fixed;inset:0;z-index:200;background:rgba(16,20,8,.5);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);display:flex;align-items:center;justify-content:center;padding:1.1rem;opacity:0;transition:opacity .35s';
+    ov.innerHTML =
+      '<div id="dep-noel-card" style="position:relative;max-width:26rem;width:100%;border-radius:1.5rem;overflow:hidden;background:#ffffff;border:1px solid #e9ecdf;box-shadow:0 40px 120px -30px rgba(0,0,0,.45);transform:scale(.93);transition:transform .45s cubic-bezier(.16,1,.3,1)">' +
+      '<svg style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none" aria-hidden="true"><g fill="none" stroke-width="1.3" stroke-linecap="round"><g transform="translate(42,132) scale(0.95)" stroke="#699917" opacity="0.9"><path d="M0 -7V7M-7 0H7M-4.5 -4.5L4.5 4.5M-4.5 4.5L4.5 -4.5"/></g><g transform="translate(382,118) scale(0.8)" stroke="#83bd1d" opacity="0.85"><path d="M0 -7V7M-7 0H7M-4.5 -4.5L4.5 4.5M-4.5 4.5L4.5 -4.5"/></g><g transform="translate(28,268) scale(0.6)" stroke="#83bd1d" opacity="0.7"><path d="M0 -7V7M-7 0H7M-4.5 -4.5L4.5 4.5M-4.5 4.5L4.5 -4.5"/></g><g transform="translate(394,262) scale(0.62)" stroke="#699917" opacity="0.8"><path d="M0 -7V7M-7 0H7M-4.5 -4.5L4.5 4.5M-4.5 4.5L4.5 -4.5"/></g><g transform="translate(208,342) scale(0.55)" stroke="#699917" opacity="0.8"><path d="M0 -7V7M-7 0H7M-4.5 -4.5L4.5 4.5M-4.5 4.5L4.5 -4.5"/></g><g transform="translate(60,392) scale(0.5)" stroke="#83bd1d" opacity="0.65"><path d="M0 -7V7M-7 0H7M-4.5 -4.5L4.5 4.5M-4.5 4.5L4.5 -4.5"/></g><g transform="translate(368,396) scale(0.55)" stroke="#83bd1d" opacity="0.7"><path d="M0 -7V7M-7 0H7M-4.5 -4.5L4.5 4.5M-4.5 4.5L4.5 -4.5"/></g><g transform="translate(120,92) scale(0.45)" stroke="#83bd1d" opacity="0.55"><path d="M0 -7V7M-7 0H7M-4.5 -4.5L4.5 4.5M-4.5 4.5L4.5 -4.5"/></g><g transform="translate(300,86) scale(0.42)" stroke="#699917" opacity="0.5"><path d="M0 -7V7M-7 0H7M-4.5 -4.5L4.5 4.5M-4.5 4.5L4.5 -4.5"/></g><g transform="translate(26,196) scale(0.4)" stroke="#699917" opacity="0.5"><path d="M0 -7V7M-7 0H7M-4.5 -4.5L4.5 4.5M-4.5 4.5L4.5 -4.5"/></g><g transform="translate(396,190) scale(0.38)" stroke="#83bd1d" opacity="0.5"><path d="M0 -7V7M-7 0H7M-4.5 -4.5L4.5 4.5M-4.5 4.5L4.5 -4.5"/></g><g transform="translate(160,300) scale(0.34)" stroke="#83bd1d" opacity="0.45"><path d="M0 -7V7M-7 0H7M-4.5 -4.5L4.5 4.5M-4.5 4.5L4.5 -4.5"/></g><g transform="translate(262,296) scale(0.36)" stroke="#699917" opacity="0.5"><path d="M0 -7V7M-7 0H7M-4.5 -4.5L4.5 4.5M-4.5 4.5L4.5 -4.5"/></g><g transform="translate(336,330) scale(0.4)" stroke="#83bd1d" opacity="0.5"><path d="M0 -7V7M-7 0H7M-4.5 -4.5L4.5 4.5M-4.5 4.5L4.5 -4.5"/></g></g></svg>' +
+      '<button type="button" id="dep-noel-x" aria-label="Fermer" style="position:absolute;top:.75rem;right:.75rem;z-index:10;width:2.25rem;height:2.25rem;border-radius:99px;display:flex;align-items:center;justify-content:center;color:#5b6455;background:#fff;border:1px solid #e3e7d9;cursor:pointer;box-shadow:0 2px 8px rgba(20,26,12,.08)">' +
+      '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>' +
+      '<div style="position:relative;padding:2rem 1.5rem 1.6rem;text-align:center">' +
+      '<img src="images/logo-hd.png" alt="Dépanéo Electronics" style="height:58px;margin:0 auto;display:block"/>' +
+      '<h2 style="font:700 2.3rem/1.1 \'Space Grotesk\',sans-serif;letter-spacing:-.02em;margin:1.05rem 0 0;color:#f18a1d">Joyeuses fêtes&nbsp;!</h2>' +
+      '<p style="font:400 .92rem/1.55 Inter,sans-serif;color:#5b6455;margin:.7rem auto 0;max-width:19rem">Toute l\'équipe <strong style="color:#101408">Dépanéo Electronics</strong> vous souhaite un Noël magique&nbsp;!</p>' +
+      '<div style="position:relative;height:150px;margin-top:1.15rem">' +
+      '<img src="images/noel-tracteur.png" alt="" style="position:absolute;left:4%;bottom:7px;width:45%;height:auto;pointer-events:none"/>' +
+      '<img src="images/noel-sapin.png" alt="" style="position:absolute;right:3%;bottom:7px;width:40%;height:auto;pointer-events:none"/>' +
+      '<svg viewBox="0 0 400 18" preserveAspectRatio="none" style="position:absolute;left:-8%;width:116%;bottom:0;height:15px;fill:none;stroke:#699917;stroke-width:2.6;stroke-linecap:round" aria-hidden="true"><path d="M0 12 Q55 5 115 10 T235 9 T400 11"/></svg>' +
+      '</div>' +
+      '<p style="font:600 .92rem/1.4 Inter,sans-serif;color:#3f4839;margin:1.05rem 0 0">Merci pour votre fidélité&nbsp;!</p>' +
+      '<button type="button" id="dep-noel-ok" class="btn-primary" style="font:600 .92rem/1 Inter,sans-serif;padding:.85rem 2rem;border-radius:99px;cursor:pointer;border:0;margin-top:1rem">Continuer vers le site</button>' +
+      '</div></div>';
+    document.body.appendChild(ov);
+    var card = ov.querySelector('#dep-noel-card');
+    function fermer() {
+      try { sessionStorage.setItem('dep-noel-2026', '1'); } catch (e) {}
+      ov.style.opacity = '0'; card.style.transform = 'scale(.93)';
+      setTimeout(function () { ov.remove(); }, 350);
+    }
+    ov.addEventListener('click', function (e) { if (e.target === ov) fermer(); });
+    ov.querySelector('#dep-noel-x').addEventListener('click', fermer);
+    ov.querySelector('#dep-noel-ok').addEventListener('click', fermer);
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') fermer(); });
+    setTimeout(function () { ov.style.opacity = '1'; card.style.transform = 'scale(1)'; }, 600);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', noel);
+  else noel();
 })();
