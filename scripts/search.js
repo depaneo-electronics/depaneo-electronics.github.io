@@ -383,7 +383,8 @@
       '<img src="images/noel-sapin.png" alt="" style="position:absolute;right:3%;bottom:7px;width:40%;height:auto;pointer-events:none"/>' +
       '<svg viewBox="0 0 400 18" preserveAspectRatio="none" style="position:absolute;left:-8%;width:116%;bottom:0;height:15px;fill:none;stroke:#699917;stroke-width:2.6;stroke-linecap:round" aria-hidden="true"><path d="M0 12 Q55 5 115 10 T235 9 T400 11"/></svg>' +
       '</div>' +
-      '<p style="font:600 .92rem/1.4 Inter,sans-serif;color:#3f4839;margin:1.05rem 0 0">Merci pour votre fidélité&nbsp;!</p>' +
+      '<p style="display:inline-block;font:600 .88rem/1.5 Inter,sans-serif;color:#9a5b10;background:#fdf1dd;border:1px solid #f2ddbb;border-radius:.85rem;padding:.6rem 1.05rem;margin:1.05rem 0 0">Fermeture de fin d\'année&nbsp;: du <strong>24 décembre</strong> au <strong>3 janvier inclus</strong><br/>Réouverture le lundi 4 janvier 2027</p>' +
+      '<p style="font:600 .92rem/1.4 Inter,sans-serif;color:#3f4839;margin:.7rem 0 0">Merci pour votre fidélité&nbsp;!</p>' +
       '<button type="button" id="dep-noel-ok" class="btn-primary" style="font:600 .92rem/1 Inter,sans-serif;padding:.85rem 2rem;border-radius:99px;cursor:pointer;border:0;margin-top:1rem">Continuer vers le site</button>' +
       '</div></div>';
     document.body.appendChild(ov);
