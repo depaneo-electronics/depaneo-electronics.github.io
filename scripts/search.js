@@ -376,14 +376,14 @@
       '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>' +
       '<div style="position:relative;padding:2rem 1.5rem 1.6rem;text-align:center">' +
       '<img src="images/logo-hd.png" alt="Dépanéo Electronics" style="height:58px;margin:0 auto;display:block"/>' +
-      '<h2 style="font:700 2.3rem/1.1 \'Space Grotesk\',sans-serif;letter-spacing:-.02em;margin:1.05rem 0 0;color:#f18a1d">Joyeuses fêtes&nbsp;!</h2>' +
+      '<h2 style="font:700 2.05rem/1.12 \'Space Grotesk\',sans-serif;letter-spacing:-.02em;margin:1.05rem 0 0;background:linear-gradient(103deg,#a8720e 0%,#e3a82c 22%,#f7d878 38%,#c8891a 55%,#f2cf6b 72%,#b67c12 88%,#e8b84b 100%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 1px 0 rgba(255,255,255,.25)">Joyeuses fêtes<br/>de fin d\'année&nbsp;!</h2>' +
       '<p style="font:400 .92rem/1.55 Inter,sans-serif;color:#5b6455;margin:.7rem auto 0;max-width:19rem">Toute l\'équipe <strong style="color:#101408">Dépanéo Electronics</strong> vous souhaite un Noël magique&nbsp;!</p>' +
       '<div style="position:relative;height:150px;margin-top:1.15rem">' +
       '<img src="images/noel-tracteur.png" alt="" style="position:absolute;left:4%;bottom:7px;width:45%;height:auto;pointer-events:none"/>' +
       '<img src="images/noel-sapin.png" alt="" style="position:absolute;right:3%;bottom:7px;width:40%;height:auto;pointer-events:none"/>' +
       '<svg viewBox="0 0 400 18" preserveAspectRatio="none" style="position:absolute;left:-8%;width:116%;bottom:0;height:15px;fill:none;stroke:#699917;stroke-width:2.6;stroke-linecap:round" aria-hidden="true"><path d="M0 12 Q55 5 115 10 T235 9 T400 11"/></svg>' +
       '</div>' +
-      '<p style="display:inline-block;font:600 .88rem/1.5 Inter,sans-serif;color:#9a5b10;background:#fdf1dd;border:1px solid #f2ddbb;border-radius:.85rem;padding:.6rem 1.05rem;margin:1.05rem 0 0">Fermeture de fin d\'année&nbsp;: du <strong>24 décembre</strong> au <strong>3 janvier inclus</strong><br/>Réouverture le lundi 4 janvier 2027</p>' +
+      '<p style="font:600 .92rem/1.5 Inter,sans-serif;color:#3f4839;margin:1rem 0 0">L\'entreprise ferme le 24 décembre et rouvre le 4 janvier 2027.</p>' +
       '<p style="font:600 .92rem/1.4 Inter,sans-serif;color:#3f4839;margin:.7rem 0 0">Merci pour votre fidélité&nbsp;!</p>' +
       '<button type="button" id="dep-noel-ok" class="btn-primary" style="font:600 .92rem/1 Inter,sans-serif;padding:.85rem 2rem;border-radius:99px;cursor:pointer;border:0;margin-top:1rem">Continuer vers le site</button>' +
       '</div></div>';
